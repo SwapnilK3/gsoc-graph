@@ -1,0 +1,24 @@
+# GSoC Insight Engine - Dependencies
+
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+
+# Database ORM
+tortoise-orm[asyncpg]==0.21.7
+aiosqlite==0.20.0
+
+# HTTP Client
+httpx==0.27.2
+
+# Data Validation
+pydantic==2.9.2
+
+# Async Support
+asyncio==3.4.3
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# CLI Colors (optional but nice)
+rich==13.9.4
